@@ -1,5 +1,5 @@
 # stage: 1
-FROM node:12
+FROM node:20
 
 WORKDIR /app
 ADD . /app
