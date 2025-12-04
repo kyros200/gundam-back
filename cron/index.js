@@ -2,7 +2,7 @@ const axios = require('axios');
 const cron = require('node-cron');
 const K = require("../database/KnexConnection");
 
-const getAllCards = cron.schedule('* * * * *', async () => {
+const getAllCards = cron.schedule('0 0 * * *', async () => {
     actualRequest = 0;
     console.log("Job has started...")
     const response = await axios.get('https://apitcg.com/api/gundam/cards?limit=100&page=1', {headers: {'x-api-key': process.env.API_KEY}})
